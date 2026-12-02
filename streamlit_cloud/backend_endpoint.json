@@ -1,8 +1,8 @@
 {
-  "backend_url": "https://cleveland-launches-arctic-alpha.trycloudflare.com",
-  "updated_at": "2026-11-22T15:32:35.043549+08:00",
+  "backend_url": "https://registrar-township-extra-anniversary.trycloudflare.com",
+  "updated_at": "2026-12-02T13:11:19.513055+08:00",
   "service": "marine-knowledge-api",
   "credentials_not_in_this_file": true,
   "signature_version": "hmac-sha256-v1",
-  "signature": "05104079275ffad60a9db70ebad1a3789fa00ff0831ae4cb6e840bcac6dbec83"
+  "signature": "bceee6db93476bda4eaea41856e84a8d7216cf6a08e4d58a17b883ab739cc9c5"
 }
